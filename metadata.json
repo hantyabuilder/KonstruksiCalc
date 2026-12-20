@@ -1,0 +1,6 @@
+{
+  "name": "KonstruksiCalc Multi-Agent RAB Studio",
+  "description": "Studio penyusunan Rencana Anggaran Biaya (RAB) bangunan berbasis 5 Agen AI spesialis sesuai standar konstruksi Indonesia (SNI / AHSP).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
